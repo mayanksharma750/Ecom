@@ -1,14 +1,14 @@
-package com.telusko.springecom.service;
+package com.mayank.springecom.service;
 
-import com.telusko.springecom.model.Order;
-import com.telusko.springecom.model.OrderItem;
-import com.telusko.springecom.model.Product;
-import com.telusko.springecom.model.dto.OrderItemRequest;
-import com.telusko.springecom.model.dto.OrderItemResponse;
-import com.telusko.springecom.model.dto.OrderRequest;
-import com.telusko.springecom.model.dto.OrderResponse;
-import com.telusko.springecom.repo.OrderRepo;
-import com.telusko.springecom.repo.ProductRepo;
+import com.mayank.springecom.model.Order;
+import com.mayank.springecom.model.OrderItem;
+import com.mayank.springecom.model.Product;
+import com.mayank.springecom.model.dto.OrderItemRequest;
+import com.mayank.springecom.model.dto.OrderItemResponse;
+import com.mayank.springecom.model.dto.OrderRequest;
+import com.mayank.springecom.model.dto.OrderResponse;
+import com.mayank.springecom.repo.OrderRepo;
+import com.mayank.springecom.repo.ProductRepo;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

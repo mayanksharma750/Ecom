@@ -1,4 +1,4 @@
-package com.telusko.springecom;
+package com.mayank.springecom;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

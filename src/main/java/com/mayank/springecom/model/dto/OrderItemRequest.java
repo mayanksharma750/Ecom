@@ -1,4 +1,4 @@
-package com.telusko.springecom.model.dto;
+package com.mayank.springecom.model.dto;
 
 public record OrderItemRequest(
         int productId,

@@ -1,7 +1,7 @@
-package com.telusko.springecom.controller;
+package com.mayank.springecom.controller;
 
-import com.telusko.springecom.model.Product;
-import com.telusko.springecom.service.ProductService;
+import com.mayank.springecom.model.Product;
+import com.mayank.springecom.service.ProductService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

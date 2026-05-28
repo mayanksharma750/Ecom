@@ -1,7 +1,7 @@
-package com.telusko.springecom.service;
+package com.mayank.springecom.service;
 
-import com.telusko.springecom.model.Product;
-import com.telusko.springecom.repo.ProductRepo;
+import com.mayank.springecom.model.Product;
+import com.mayank.springecom.repo.ProductRepo;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.web.multipart.MultipartFile;

@@ -1,4 +1,4 @@
-package com.telusko.springecom;
+package com.mayank.springecom;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

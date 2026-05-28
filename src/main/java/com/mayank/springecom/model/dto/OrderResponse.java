@@ -1,4 +1,4 @@
-package com.telusko.springecom.model.dto;
+package com.mayank.springecom.model.dto;
 
 import java.time.LocalDate;
 import java.util.List;
